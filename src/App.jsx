@@ -1,9 +1,17 @@
 import React from 'react'
-import Section1 from './Section1/Section1'
+
+
 const App = () => {
+
+  function inputChange(val){
+     console.log(val);
+  }
+
   return (
     <div>
-      <Section1/>
+      <input className='bg-red-200 w-full ' type='text' onChange={function(elem){
+         inputChange(elem.target.value)
+      }}></input>
     </div>
   )
 }

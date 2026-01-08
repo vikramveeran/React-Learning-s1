@@ -4,10 +4,12 @@ const RightContent = () => {
 
   const values = [{num:"1",p:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores odit excepturi repellat at necessitatibus.",btn:"satisfied" },
               {num:"2",p:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores odit excepturi repellat at necessitatibus.",btn:"underserved"},
-              {num:"3",p:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores odit excepturi repellat at necessitatibus.",btn:"Underbanked"}
+              {num:"3",p:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores odit excepturi repellat at necessitatibus.",btn:"Underbanked"},
+              {num:"2",p:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores odit excepturi repellat at necessitatibus.",btn:"underserved"},
+              {num:"2",p:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores odit excepturi repellat at necessitatibus.",btn:"underserved"},
   ]
   return (
-    <div className=' h-full w-full flex justify-center items-center'>
+    <div className=' h-full w-full flex justify-center items-center overflow-x-auto '>
        <div className='flex gap-8'>
          {values.map(function(value){
             return<RightCard 
